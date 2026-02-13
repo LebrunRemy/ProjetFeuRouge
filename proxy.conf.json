@@ -1,0 +1,29 @@
+{
+  "/feu-a": {
+    "target": "http://192.168.2.250:5000",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/feu-a": ""
+    }
+  },
+  "/feu-b": {
+    "target": "http://192.168.2.127:5000",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/feu-b": ""
+    }
+  },
+  "/feu-c": {
+    "target": "http://192.168.2.10:5000",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/feu-c": ""
+    }
+  }
+}
